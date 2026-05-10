@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		1833493A2FB11EB600FB5D5E /* launch.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 183349392FB11EB600FB5D5E /* launch.jpg */; };
 		185D44272FABAF6B00C6E3CA /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 185D44262FABAF6B00C6E3CA /* GoogleService-Info.plist */; };
 		18B190362FB1001C00D92CA6 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 18B190352FB1001C00D92CA6 /* FirebaseAuth */; };
 		18B190382FB1001C00D92CA6 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 18B190372FB1001C00D92CA6 /* FirebaseFirestore */; };
@@ -25,6 +26,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		183349392FB11EB600FB5D5E /* launch.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = launch.jpg; sourceTree = "<group>"; };
 		185D44262FABAF6B00C6E3CA /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		18B6E4692FAB21750035B6A2 /* tapSound.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = tapSound.mp3; sourceTree = "<group>"; };
 		18B6E46B2FAB440F0035B6A2 /* InitialVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InitialVC.swift; sourceTree = "<group>"; };
@@ -99,6 +101,7 @@
 				2E74018C26B36E37006688B8 /* SceneDelegate.swift */,
 				2E74019026B36E37006688B8 /* Main.storyboard */,
 				2E74019326B36E3B006688B8 /* Assets.xcassets */,
+				183349392FB11EB600FB5D5E /* launch.jpg */,
 				18B6E4692FAB21750035B6A2 /* tapSound.mp3 */,
 				2E74019526B36E3B006688B8 /* LaunchScreen.storyboard */,
 				2E74019826B36E3B006688B8 /* Info.plist */,
@@ -171,6 +174,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1833493A2FB11EB600FB5D5E /* launch.jpg in Resources */,
 				18B6E46A2FAB21750035B6A2 /* tapSound.mp3 in Resources */,
 				2E74019726B36E3B006688B8 /* LaunchScreen.storyboard in Resources */,
 				185D44272FABAF6B00C6E3CA /* GoogleService-Info.plist in Resources */,
